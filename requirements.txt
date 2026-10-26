@@ -1,0 +1,6 @@
+megatron-core>=0.16,<0.20
+modelscope
+peft>=0.11,<0.21
+safetensors
+tqdm
+transformers>=4.33
